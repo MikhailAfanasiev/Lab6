@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой блог</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Мой блог</h1>
+        <p>Добро пожаловать на сайт про нейросети</p>
+        <!-- Кнопка переключения темы -->
+        <button id="themeToggle" class="theme-toggle">Темная тема</button>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Главная</a></li>
+            <li><a href="#about">О нас</a></li>
+            <li><a href="#contact">Контакты</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <main>
+            <h2>Информация о нейросетях</h2>
+            <div class="accordion">
+                <div class="accordion-item">
+                    <h3 class="accordion-header">Grok</h3>
+                    <div class="accordion-content">
+                        <p>Grok — генеративный чат-бот на основе искусственного интеллекта, разработанный компанией xAI...</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h3 class="accordion-header">Gemini</h3>
+                    <div class="accordion-content">
+                        <p>Гемини (Gemini) – это семейство мультимодальных моделей искусственного интеллекта от Google...</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h3 class="accordion-header">ChatGPT</h3>
+                    <div class="accordion-content">
+                        <p>ChatGPT — это чат-бот, разработанный OpenAI, основанный на архитектуре GPT...</p>
+                    </div>
+                </div>
+            </div>
+
+            <h2>Фотогалерея</h2>
+            <div class="gallery-filter">
+                <button class="filter-btn active" data-category="all">Все</button>
+                <button class="filter-btn" data-category="neural">Нейросети</button>
+                <button class="filter-btn" data-category="tech">Технологии</button>
+                <button class="filter-btn" data-category="travel">Путешествия</button>
+            </div>
+            <div class="gallery">
+                <img src="network.png" alt="Нейросеть 1" data-category="neural">
+                <img src="2.png" alt="Нейросеть 2" data-category="neural">
+                <img src="istockphoto-830010528-170667a.jpg" alt="Технология 1" data-category="tech">
+                <img src="images.jpg" alt="Технология 2" data-category="tech">
+                <img src="A2oeUwop.jpg" alt="Путешествие 1" data-category="travel">
+                <img src="na-kraju-zemli-10-neobychnyh-idej-dlja-puteshestvija_1517331980822771222.jpg" alt="Путешествие 2" data-category="travel">
+            </div>
+            <!-- Вставь этот блок ПЕРЕД </main> или ПОСЛЕ галереи -->
+<h2>Отзывы пользователей</h2>
+<div class="reviews-carousel">
+    <button class="carousel-btn prev" id="prevBtn">❮</button>
+    <div class="carousel-container">
+        <div class="carousel-track" id="carouselTrack">
+            <!-- Отзывы будут добавлены через JS -->
+        </div>
+    </div>
+    <button class="carousel-btn next" id="nextBtn">❯</button>
+</div>
+<!-- === СЛУЧАЙНЫЕ ИЗОБРАЖЕНИЯ === -->
+<h2>Случайные изображения</h2>
+<div id="images" class="images-grid">
+    <!-- Изображения будут добавлены через JS -->
+</div>
+        </main>
+
+        <aside>
+            <h3>О нас</h3>
+            <p>Мы - команда энтузиастов, которые хотят познакомить именно тебя с миром нейросетей...</p>
+            <h3>Категории</h3>
+            <ul>
+                <li><a href="#travel">Путешествия</a></li>
+                <li><a href="#coding">Программирование</a></li>
+                <li><a href="#lifestyle">Образ жизни</a></li>
+            </ul>
+        </aside>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Мой блог. Все права защищены.</p>
+        <p><a href="#contact">Связаться со мной</a></p>
+    </footer>
+
+    <!-- Кнопка "Наверх" -->
+    <button id="scrollTopBtn" title="Наверх">↑</button>
+
+    <!-- Модальное окно -->
+    <div id="modal" class="modal">
+        <span id="modalClose" class="modal-close">×</span>
+        <img id="modalImage" class="modal-content" src="" alt="Увеличенное изображение">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
